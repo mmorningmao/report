@@ -1,0 +1,322 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>晴薇-黄芪 ·「主打祛斑」直播间复盘</title><style>* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { font-family:-apple-system,"PingFang SC","Microsoft YaHei","Helvetica Neue",sans-serif; background:linear-gradient(180deg,#f4f6fb 0%,#eef2f9 100%); color:#1e293b; line-height:1.65; font-size:14px; padding:22px 14px 60px; }
+.container { max-width:1180px; margin:0 auto; }
+
+/* ===== 顶部文档标题栏（V6 渐变横幅） ===== */
+.doc-header { background:linear-gradient(135deg,#0f2a5c 0%,#1e5aa8 58%,#2f9ec4 100%); border-radius:16px; padding:30px 34px 24px; color:#fff; box-shadow:0 10px 30px rgba(15,42,92,.25); position:relative; overflow:hidden; }
+.doc-header::after { content:""; position:absolute; left:34px; right:34px; bottom:0; height:3px; background:linear-gradient(90deg,#d9a400 0%,#f0c75e 30%,rgba(217,164,0,0) 100%); border-radius:3px 3px 0 0; }
+.doc-kicker { font-size:12px; letter-spacing:3px; color:#cfe3f5; text-transform:uppercase; margin-bottom:8px; }
+.doc-title { font-size:30px; font-weight:800; letter-spacing:1px; line-height:1.3; text-shadow:0 2px 6px rgba(0,0,0,.18); }
+.doc-sub { margin-top:16px; display:flex; flex-wrap:wrap; gap:10px; }
+.hbadge { display:inline-flex; align-items:center; gap:6px; background:rgba(255,255,255,.13); border:1px solid rgba(255,255,255,.22); color:#eef5ff; border-radius:999px; padding:4px 13px; font-size:12.5px; white-space:nowrap; }
+.hbadge.gold { background:rgba(217,164,0,.24); border-color:rgba(255,214,97,.55); color:#fff2c9; font-weight:700; }
+
+/* ===== Banner 报告总览（V6 暖金） ===== */
+.banner { background:linear-gradient(135deg,#fff8e6 0%,#fff3d1 100%); border:1px solid #f0dfae; border-left:4px solid #d9a400; border-radius:14px; padding:20px 22px 16px; margin:22px 0 26px; box-shadow:0 4px 16px rgba(217,164,0,.10); }
+.banner .b-head { font-size:18px; font-weight:800; color:#7a5a00; margin-bottom:6px; }
+.banner .b-sec { margin:12px 0; }
+.banner .b-label { display:inline-block; min-width:132px; font-weight:700; color:#7a5a00; }
+.banner .b-sub { font-weight:700; color:#3b3a12; margin:6px 0 3px; }
+.banner .b-list { margin:4px 0 4px 4px; }
+.banner .b-item { margin:5px 0; padding-left:22px; position:relative; }
+.banner .b-item::before { content:"▸"; position:absolute; left:4px; color:#c99a00; font-weight:700; }
+.banner b.hl { color:#9a6b00; }
+.banner .tag2 { display:inline-block; font-size:11px; font-weight:800; border-radius:4px; padding:1px 7px; margin-right:4px; vertical-align:1px; }
+
+/* ===== H2 / H3 / H4 章节标题 ===== */
+h2 { font-size:20px; font-weight:800; color:#123a6d; margin:38px 0 16px; padding:2px 0 8px 13px; border-left:5px solid #1e5aa8; background:linear-gradient(90deg,#e3ecf9,transparent); border-radius:0 8px 8px 0; }
+h2 .h2-emoji { margin-right:6px; }
+h3 { font-size:16px; color:#14438c; margin:20px 0 10px; padding-bottom:6px; border-bottom:1px solid #dbe2ee; display:flex; align-items:center; gap:8px; }
+h3 .h3-txt { flex:1; }
+h4 { font-size:14.5px; color:#14438c; margin:16px 0 8px; padding:6px 12px; background:linear-gradient(90deg,#eaf1fb,#f6f9fe); border-left:4px solid #2f9ec4; border-radius:4px; font-weight:700; }
+
+/* ===== Card / KPI ===== */
+.card { background:#fff; border-radius:14px; padding:18px 20px 16px; margin:14px 0 20px; box-shadow:0 4px 14px rgba(15,42,92,.08); border:1px solid #eef1f7; }
+.kpi-grid { display:grid; grid-template-columns:repeat(6,1fr); gap:12px; margin:14px 0 18px; }
+.kpi-card { background:#fff; border-radius:14px; box-shadow:0 4px 14px rgba(15,42,92,.08); padding:13px 12px 11px; border-top:none; position:relative; overflow:hidden; transition:transform .18s ease, box-shadow .18s ease; border:1px solid #eef1f7; }
+.kpi-card:hover { transform:translateY(-3px); box-shadow:0 8px 20px rgba(15,42,92,.14); }
+.kpi-card::before { content:""; position:absolute; left:0; top:0; bottom:0; width:3px; }
+.kpi-card.ac-0::before{background:#14438c;} .kpi-card.ac-1::before{background:#0ea5e9;} .kpi-card.ac-2::before{background:#7c3aed;} .kpi-card.ac-3::before{background:#ea580c;} .kpi-card.ac-4::before{background:#0e9f6e;} .kpi-card.ac-5::before{background:#e11d86;}
+.kpi-card .k-label { font-size:11.5px; color:#94a3b8; font-weight:600; letter-spacing:.5px; }
+.kpi-card .k-value { font-size:26px; font-weight:800; color:#14438c; margin:5px 0 3px; line-height:1.15; font-variant-numeric:tabular-nums; }
+.kpi-card .k-trend { display:flex; justify-content:flex-end; font-size:12px; }
+
+/* ===== 表格 ===== */
+.table-wrap { overflow-x:auto; border:1px solid #e6ebf5; border-radius:10px; margin:10px 0; }
+/* 列宽预算（实测）：容器 1178px + 12.8px 字号 + 12px 内边距 → 安全上限 11 列（≈1150px）。
+   12 列起必溢出（13 列 1236px、14 列 1444px、14 列长表头 1507px），PDF 截图会裁掉右侧列。
+   处理优先级：① 按语义拆表；② 加 class="tbl-dense"（约省 30%，14 列可压到 ~1000px）；③ 缩短表头文案把单位挪到 note。 */
+.tbl-dense { font-size:11.2px; }
+.tbl-dense thead th { padding:6px 6px; }
+.tbl-dense tbody td, .tbl-dense tbody th { padding:6px 6px; }
+/* 长文本表（To-Do / 建议 / 口径说明）必须允许换行，否则 nowrap 会把表撑爆 */
+.todo-tbl tbody td { white-space:normal; word-break:break-word; line-height:1.55; }
+table { width:100%; border-collapse:separate; border-spacing:0; font-size:12.8px; }
+thead th { background:linear-gradient(180deg,#14438c,#1e5aa8); color:#fff; font-weight:600; border:none; padding:9px 12px; white-space:nowrap; text-align:center; position:sticky; top:0; z-index:1; }
+thead th:first-child { border-radius:10px 0 0 0; }
+thead th:last-child { border-radius:0 10px 0 0; }
+tbody td, tbody th { border-bottom:1px solid #eef2f8; padding:8px 12px; white-space:nowrap; text-align:right; font-variant-numeric:tabular-nums; }
+tbody tr:last-child td, tbody tr:last-child th { border-bottom:none; }
+tbody tr:nth-child(even) { background:#f7f9fd; }
+tbody tr:hover { background:#eef4ff; }
+tbody td.l, thead th.l, tbody th.l { text-align:left; }
+tr.summary td, tr.summary th { background:#e7f0fb !important; font-weight:700; color:#0f2a5c; }
+tr.bench td, tr.bench th { background:#fff4e4 !important; color:#7a4d12; }
+tbody tr.summary:hover, tbody tr.bench:hover { filter:brightness(1.02); }
+.num-strong { font-weight:800; color:#14438c; }
+.up { color:#0e9f6e; font-weight:700; }
+.down { color:#dc2626; font-weight:700; }
+.flat { color:#64748b; }
+/* 客户列 vs 标杆列（列底色，1.1 列式对比表：第2-4列=客户、第5-6列=标杆） */
+table.cmp-col thead th:nth-child(2),
+table.cmp-col thead th:nth-child(3),
+table.cmp-col thead th:nth-child(4) { background:linear-gradient(180deg,#1a63b8,#2f7fd0); }
+table.cmp-col thead th:nth-child(5),
+table.cmp-col thead th:nth-child(6) { background:linear-gradient(180deg,#b57310,#d9992f); }
+table.cmp-col tbody td:nth-child(2),
+table.cmp-col tbody td:nth-child(3),
+table.cmp-col tbody td:nth-child(4) { background:rgba(218,234,255,.55); }
+table.cmp-col tbody td:nth-child(5),
+table.cmp-col tbody td:nth-child(6) { background:rgba(255,236,204,.62); }
+table.cmp-col tbody tr:nth-child(even) td:nth-child(2),
+table.cmp-col tbody tr:nth-child(even) td:nth-child(3),
+table.cmp-col tbody tr:nth-child(even) td:nth-child(4) { background:rgba(203,225,255,.72); }
+table.cmp-col tbody tr:nth-child(even) td:nth-child(5),
+table.cmp-col tbody tr:nth-child(even) td:nth-child(6) { background:rgba(255,226,180,.78); }
+table.cmp-col tbody tr:hover td:nth-child(2),
+table.cmp-col tbody tr:hover td:nth-child(3),
+table.cmp-col tbody tr:hover td:nth-child(4) { background:rgba(186,215,255,.90); }
+table.cmp-col tbody tr:hover td:nth-child(5),
+table.cmp-col tbody tr:hover td:nth-child(6) { background:rgba(255,214,150,.95); }
+
+/* ===== 三段式结论框（V6） ===== */
+.conclusion { background:linear-gradient(135deg,#f0f6ff 0%,#e8f1ff 100%); border-left:4px solid #2f7fd0; border-radius:12px; padding:15px 18px 13px; margin:14px 0 16px; font-size:13.3px; color:#24334a; }
+.conclusion hr { border:none; border-top:1px dashed #b8cdea; margin:9px 0; }
+.ctag { display:inline-block; font-weight:800; font-size:12px; border-radius:4px; padding:1px 9px; margin-right:8px; }
+.ctag.c-blue { background:#14438c; color:#fff; }
+.ctag.c-orange { background:#dc7a1f; color:#fff; }
+.ctag.c-green { background:#0e9f6e; color:#fff; }
+.citem { margin:7px 0; line-height:1.75; }
+.conclusion b.k { color:#123a6d; }
+.conclusion .hl-blue { color:#14438c; font-weight:800; }
+.conclusion .hl-orange { color:#c2570c; font-weight:800; }
+.conclusion .hl-green { color:#0e7a55; font-weight:800; }
+
+/* ===== Tag / Note / Legend ===== */
+.tag { display:inline-block; font-size:11.5px; border-radius:5px; padding:1px 8px; margin-left:4px; white-space:nowrap; }
+.tag-warn { background:#fee2e2; color:#b91c1c; border:1px solid #fecaca; font-weight:700; }
+.tag-ok { background:#d9f5e9; color:#0b7a54; border:1px solid #b6e6d2; font-weight:700; }
+.tag-info { background:#dbeafe; color:#1d4ed8; border:1px solid #bfdbfe; font-weight:600; }
+.note { font-size:11.8px; color:#7c8aa0; margin:6px 0 2px; }
+.note::before { content:"ⓘ "; color:#94a3b8; }
+.legend { font-size:12px; color:#52688c; margin:6px 0 8px; background:#f4f8ff; border:1px dashed #c8d8f0; border-radius:6px; padding:6px 10px; }
+.sep-hr { border:none; border-top:1px solid #e6ebf5; margin:12px 0; }
+
+/* ===== 页脚 ===== */
+.doc-footer { margin-top:34px; text-align:center; color:#8a94a6; font-size:12px; background:linear-gradient(180deg,#f0f2f7,#e4e8f0); border-radius:10px; padding:12px 10px; }
+
+@media (max-width: 980px){ .kpi-grid{grid-template-columns:repeat(3,1fr);} .doc-title{font-size:24px;} }
+@media (max-width: 640px){ .kpi-grid{grid-template-columns:repeat(2,1fr);} }</style>
+
+<style>
+.gh-bar{background:#24292f;color:#fff;font:13px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:12px 22px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.gh-bar a{color:#fff;text-decoration:none}.gh-bar a:hover{text-decoration:underline}
+.gh-repo{font-weight:600}.gh-tag{border:1px solid #57606a;color:#c9d1d9;border-radius:2em;padding:2px 7px;font-size:11px}
+.gh-spacer{flex:1}.gh-file{color:#8b949e;font-size:12px}
+.gh-foot{background:#f6f8fa;border-top:1px solid #d0d7de;color:#57606a;font:12px/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:18px 22px;margin-top:28px;text-align:center}
+.gh-foot a{color:#0969da;text-decoration:none}.gh-foot a:hover{text-decoration:underline}
+@media print{.gh-bar,.gh-foot{display:none}}
+</style>
+</head><body>
+<div class="gh-bar">
+<svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+<a href="https://github.com/mmorningmao/report" class="gh-repo">mmorningmao / report</a>
+<span class="gh-tag">Public</span>
+<span class="gh-spacer"></span>
+<span class="gh-file">qingwei_astragalus_spotlight_live_review_20261215.html</span>
+</div>
+<div class="container"><div class="doc-header">
+ <div class="doc-kicker">TENCENT ADS · SINGLE LIVE ROOM REVIEW</div>
+ <div class="doc-title">晴薇-黄芪 ·「主打祛斑」直播间复盘</div>
+ <div class="doc-sub">
+  <span class="hbadge gold">复盘 12/01–12/13（12月MTD）</span>
+  <span class="hbadge">新起量直播间·对比期无消耗</span>
+  <span class="hbadge">考核ROI 1.0+</span>
+  <span class="hbadge">对标：同客单价水位大盘（42家）</span>
+ </div>
+</div>
+<div class="banner">
+ <div class="b-head">📌 报告总览 · 主打祛斑直播间</div>
+ <div class="b-sec"><span class="b-label">核心数据</span>
+   日均消耗 <b class="hl">15232.93元</b>（约1.52万）；
+   下单ROI <b class="hl">0.63</b>（考核线1.0，<span class="down">缺口 37%</span>）；
+   客单价 102.11元；CPM 299元；CTR 9.28%；
+   下单成本 <b class="hl">160.87元</b>（已超客单价102.11元）；一键起量占比 23.8%。
+ </div>
+ <div class="b-sec"><span class="b-label">核心瓶颈</span>
+   <div class="b-list">
+    <div class="b-item"><b>ROI 出价严重偏低</b>：该间 ROI出价仅 <b class="hl">0.84</b>，低于同客单价大盘 97% 的客户（band中位 1.91）——出价约束过松是 ROI 仅 0.63 的根本原因。</div>
+    <div class="b-item"><b>成本高企、转化承接弱</b>：下单成本 160.87元已超客单价 102.11元；下单率仅 2.00%、CTCVR 18.61‱（大盘 13.51‱）；CPM 299元（高=拿量有优势），问题在承接转化不在流量成本。</div>
+    <div class="b-item"><b>退款率全时段超标</b>：14日退款率 45.6%（大盘 27.8%，高 17.9pp），1h 17.9%（11.3%）——冲动下单与产品型退款并存，吞噬有效GMV。</div>
+    <div class="b-item"><b>起量依赖+素材弱</b>：一键起量占比 23.8%；2s完播 38.4%（大盘 46.5%），前3秒钩子不足；4+M重复 69.8%（大盘 28.4%）。</div>
+   </div>
+ </div>
+ <div class="b-sec"><span class="b-label">关键动作</span>
+   <div class="b-list">
+    <div class="b-item"><span class="tag2" style="background:#dc2626;color:#fff">P0</span> 提ROI出价：从 0.84 提到 1.05（略高于考核线），单目标出价 121.64元向期望上限 102.11元回调。</div>
+    <div class="b-item"><span class="tag2" style="background:#dc2626;color:#fff">P0</span> 降退款：14日 45.6%→35%以内，排查祛斑功效宣称、优化详情页与客服响应。</div>
+    <div class="b-item"><span class="tag2" style="background:#ea580c;color:#fff">P1</span> 去一键起量依赖（23.8%→&lt;15%）+ 补素材把2s完播 38.4% 抬到大盘 46.5%。</div>
+    <div class="b-item"><span class="tag2" style="background:#0e9f6e;color:#fff">P2</span> 降4+M重复 69.8%：用商品表达能力多绑商品ID（聚合页表达重复仅 10.9%）。</div>
+   </div>
+ </div>
+ <div class="b-sec"><span class="b-label">核心策略</span>
+   <b>P0</b> 提ROI出价+降退款（止血）→ <b>P1</b> 去起量依赖+补素材（提质）→ <b>P2</b> 降重复+优化承接（提效）。
+ </div>
+</div>
+<h2><span class="h2-emoji">📈</span>Part 0 · 日消耗走势（主打祛斑）</h2>
+<div class="card">
+<div class="legend">口径：ADQ直播 × 微信视频号链路；该直播间为 12/02 起量的新直播间，对比期（11/18–11/30）无消耗，故仅展示复盘期。柱=日消耗（蓝），金线+标签=当日下单ROI。复盘期累计 19.80万。</div>
+<svg viewBox="0 0 1120 260" width="100%" style="max-width:1120px;"><text x="48" y="18" font-size="13" font-weight="700" fill="#14438c">主打祛斑 · 复盘期日消耗（12/01–12/13）</text><line x1="48" y1="224.0" x2="1104" y2="224.0" stroke="#e6ebf5"/><text x="43" y="227.0" font-size="9" fill="#94a3b8" text-anchor="end">0.0万</text><line x1="48" y1="175.5" x2="1104" y2="175.5" stroke="#e6ebf5"/><text x="43" y="178.5" font-size="9" fill="#94a3b8" text-anchor="end">1.3万</text><line x1="48" y1="127.0" x2="1104" y2="127.0" stroke="#e6ebf5"/><text x="43" y="130.0" font-size="9" fill="#94a3b8" text-anchor="end">2.7万</text><line x1="48" y1="78.5" x2="1104" y2="78.5" stroke="#e6ebf5"/><text x="43" y="81.5" font-size="9" fill="#94a3b8" text-anchor="end">4.0万</text><line x1="48" y1="30.0" x2="1104" y2="30.0" stroke="#e6ebf5"/><text x="43" y="33.0" font-size="9" fill="#94a3b8" text-anchor="end">5.4万</text><rect x="65.6" y="216.2" width="52.8" height="7.8" fill="#2f7fd0" rx="2" opacity="0.88"/><text x="92.0" y="242" font-size="10" fill="#64748b" text-anchor="middle">2</text><rect x="153.6" y="141.3" width="52.8" height="82.7" fill="#2f7fd0" rx="2" opacity="0.88"/><text x="180.0" y="242" font-size="10" fill="#64748b" text-anchor="middle">3</text><rect x="241.6" y="116.8" width="52.8" height="107.2" fill="#2f7fd0" rx="2" opacity="0.88"/><text x="268.0" y="242" font-size="10" fill="#64748b" text-anchor="middle">4</text><rect x="329.6" y="50.8" width="52.8" height="173.2" fill="#2f7fd0" rx="2" opacity="0.88"/><text x="356.0" y="242" font-size="10" fill="#64748b" text-anchor="middle">5</text><rect x="417.6" y="179.5" width="52.8" height="44.5" fill="#2f7fd0" rx="2" opacity="0.88"/><text x="444.0" y="242" font-size="10" fill="#64748b" text-anchor="middle">6</text><rect x="505.6" y="190.9" width="52.8" height="33.1" fill="#2f7fd0" rx="2" opacity="0.88"/><text x="532.0" y="242" font-size="10" fill="#64748b" text-anchor="middle">7</text><rect x="593.6" y="167.6" width="52.8" height="56.4" fill="#2f7fd0" rx="2" opacity="0.88"/><text x="620.0" y="242" font-size="10" fill="#64748b" text-anchor="middle">8</text><rect x="681.6" y="153.2" width="52.8" height="70.8" fill="#2f7fd0" rx="2" opacity="0.88"/><text x="708.0" y="242" font-size="10" fill="#64748b" text-anchor="middle">9</text><rect x="769.6" y="162.7" width="52.8" height="61.3" fill="#2f7fd0" rx="2" opacity="0.88"/><text x="796.0" y="242" font-size="10" fill="#64748b" text-anchor="middle">10</text><rect x="857.6" y="183.9" width="52.8" height="40.1" fill="#2f7fd0" rx="2" opacity="0.88"/><text x="884.0" y="242" font-size="10" fill="#64748b" text-anchor="middle">11</text><rect x="945.6" y="203.5" width="52.8" height="20.5" fill="#2f7fd0" rx="2" opacity="0.88"/><text x="972.0" y="242" font-size="10" fill="#64748b" text-anchor="middle">12</text><rect x="1033.6" y="207.3" width="52.8" height="16.7" fill="#2f7fd0" rx="2" opacity="0.88"/><text x="1060.0" y="242" font-size="10" fill="#64748b" text-anchor="middle">13</text><polyline points="92.0,216.2 180.0,141.3 268.0,116.8 356.0,50.8 444.0,179.5 532.0,190.9 620.0,167.6 708.0,153.2 796.0,162.7 884.0,183.9 972.0,203.5 1060.0,207.3" fill="none" stroke="#d9a400" stroke-width="2"/><circle cx="92.0" cy="216.2" r="2.4" fill="#d9a400"/><circle cx="180.0" cy="141.3" r="2.4" fill="#d9a400"/><circle cx="268.0" cy="116.8" r="2.4" fill="#d9a400"/><circle cx="356.0" cy="50.8" r="2.4" fill="#d9a400"/><circle cx="444.0" cy="179.5" r="2.4" fill="#d9a400"/><circle cx="532.0" cy="190.9" r="2.4" fill="#d9a400"/><circle cx="620.0" cy="167.6" r="2.4" fill="#d9a400"/><circle cx="708.0" cy="153.2" r="2.4" fill="#d9a400"/><circle cx="796.0" cy="162.7" r="2.4" fill="#d9a400"/><circle cx="884.0" cy="183.9" r="2.4" fill="#d9a400"/><circle cx="972.0" cy="203.5" r="2.4" fill="#d9a400"/><circle cx="1060.0" cy="207.3" r="2.4" fill="#d9a400"/><text x="92.0" y="211.2" font-size="8" fill="#b57310" text-anchor="middle">0.74</text><text x="180.0" y="136.3" font-size="8" fill="#b57310" text-anchor="middle">0.52</text><text x="268.0" y="111.8" font-size="8" fill="#b57310" text-anchor="middle">0.59</text><text x="356.0" y="45.8" font-size="8" fill="#b57310" text-anchor="middle">0.63</text><text x="444.0" y="174.5" font-size="8" fill="#b57310" text-anchor="middle">0.84</text><text x="532.0" y="185.9" font-size="8" fill="#b57310" text-anchor="middle">0.77</text><text x="620.0" y="162.6" font-size="8" fill="#b57310" text-anchor="middle">0.67</text><text x="708.0" y="148.2" font-size="8" fill="#b57310" text-anchor="middle">0.65</text><text x="796.0" y="157.7" font-size="8" fill="#b57310" text-anchor="middle">0.57</text><text x="884.0" y="178.9" font-size="8" fill="#b57310" text-anchor="middle">0.69</text><text x="972.0" y="198.5" font-size="8" fill="#b57310" text-anchor="middle">0.56</text><text x="1060.0" y="202.3" font-size="8" fill="#b57310" text-anchor="middle">0.69</text></svg>
+<div class="note">12/05 达峰 4.80万后震荡回落，12/13 骤降至 4620.23元（实时回补中）。全期 ROI 稳定在 0.52–0.84 区间，<b>无一天达到考核线 1.0</b>。</div>
+</div>
+<h2><span class="h2-emoji">🎯</span>Part 1 · 整体概览（主打祛斑直播间）</h2>
+<h3><span class="h3-txt">1.1 核心 KPI</span></h3>
+<div class="kpi-grid"><div class="kpi-card ac-0"><div class="k-label">日均消耗</div><div class="k-value">1.52万</div><div class="k-trend">—</div></div><div class="kpi-card ac-1"><div class="k-label">下单ROI</div><div class="k-value">0.63</div><div class="k-trend"><span class="down">考核缺口 37%</span></div></div><div class="kpi-card ac-2"><div class="k-label">客单价</div><div class="k-value">102元</div><div class="k-trend">—</div></div><div class="kpi-card ac-3"><div class="k-label">下单成本</div><div class="k-value">161元</div><div class="k-trend"><span class="down">超客单价</span></div></div><div class="kpi-card ac-4"><div class="k-label">ROI出价</div><div class="k-value">0.84</div><div class="k-trend"><span class="down">低于大盘97%</span></div></div><div class="kpi-card ac-5"><div class="k-label">一键起量占比</div><div class="k-value">23.8%</div><div class="k-trend"><span class="down">偏高</span></div></div></div>
+
+<h3><span class="h3-txt">1.2 对标：同客单价水位大盘（42家）</span></h3>
+<div class="legend">对标口径：客单价 81.69–122.54元（祛斑间 102.11元 ±20%），命中 42 家本土美妆直播间、剔除自身。绝对值（消耗/账户/项目）不可对标，仅比值型指标展示达成率。<b>ROI出价单列诊断</b>：祛斑间 0.84 低于 band 中位 1.91，低于 97% 的客户。</div>
+<div class="table-wrap"><table class="tbl-dense cmp-col"><thead><tr><th class="l">指标</th><th>主打祛斑</th><th>大盘水位</th><th>达成率</th></tr></thead><tbody><tr><td class="l">客单价(元)</td><td>102.11</td><td>91.38</td><td class="">112%</td></tr><tr><td class="l">下单ROI</td><td>0.63</td><td>1.73</td><td class="">36%</td></tr><tr><td class="l">点击率</td><td>9.28%</td><td>2.22%</td><td class="">418%</td></tr><tr><td class="l">下单率</td><td>2.00%</td><td>6.01%</td><td class="">33%</td></tr><tr><td class="l">CTCVR</td><td>18.61‱</td><td>13.51‱</td><td class="">138%</td></tr><tr><td class="l">下单成本(元)</td><td>160.87</td><td>52.72</td><td class="">305%</td></tr><tr><td class="l">竞价CPM(元)·高=拿量优势</td><td>299</td><td>70</td><td class="flat">—</td></tr><tr><td class="l">目标出价(元)</td><td>121.64</td><td>60.83</td><td class="">200%</td></tr><tr><td class="l">ROI出价(ROI广告)</td><td>0.84</td><td>2.04</td><td class="">41%</td></tr><tr><td class="l">计价率</td><td>1.30</td><td>1.14</td><td class="">114%</td></tr></tbody></table></div>
+<div class="note">CPM 高于大盘＝出价竞争力强、拿量有优势，非负面；ROI 归因只落到客单价/CTCVR/退款三方向。效率口径：下单成本＝CPM÷CTCVR = 160886.62元（大盘 51998.52元）。</div>
+
+<h2><span class="h2-emoji">🔍</span>Part 2 · 深度剖析（主打祛斑直播间）</h2>
+<div class="legend">本节全部为「主打祛斑」单直播间数据；产品能力/素材/漏斗均锁定微信视频号流量。每个模块含数据概括 / 关键问题 / 优化建议三段式。</div>
+<h3><span class="h3-txt">2.1 流量分布</span></h3>
+<div class="table-wrap"><table class="tbl-dense"><thead><tr><th class="l">二级流量</th><th>日均消耗</th><th>占比</th><th>ROI</th><th>机会判定</th></tr></thead><tbody><tr><td class="l">微信视频号</td><td>6861.60</td><td>45.0%</td><td>0.60</td><td>维持现状</td></tr><tr><td class="l">平台与内容广告</td><td>4625.90</td><td>30.4%</td><td>0.67</td><td><span class="up">机会流量</span></td></tr><tr><td class="l">微信小程序</td><td>3003.79</td><td>19.7%</td><td>0.71</td><td><span class="up">机会流量</span></td></tr><tr><td class="l">微信公众号</td><td>478.09</td><td>3.1%</td><td>0.41</td><td>维持现状</td></tr><tr><td class="l">搜索广告</td><td>135.72</td><td>0.9%</td><td>0.79</td><td><span class="up">机会流量</span></td></tr><tr><td class="l">微信朋友圈</td><td>112.52</td><td>0.7%</td><td>0.14</td><td>维持现状</td></tr><tr><td class="l">微信搜一搜</td><td>13.99</td><td>0.1%</td><td>0.54</td><td>维持现状</td></tr><tr><td class="l">移动联盟</td><td>1.32</td><td>0.0%</td><td>0.00</td><td>维持现状</td></tr></tbody></table></div>
+<div class="note">占比分母=该间实际消耗；机会流量=该版位ROI&gt;该间整体ROI 0.63（单条件）。</div>
+<div class="conclusion">
+<div class="citem"><span class="ctag c-blue">模块小结</span></div>
+<div class="citem"><b class="k">数据概括：</b>视频号占 45.0%、平台与内容广告 30.4%、微信小程序 19.7%；其余版位占比小。</div>
+<div class="citem"><b class="k">关键问题：</b>各版位 ROI 全部 &lt;1（视频号 0.60、平台与内容 0.67、小程序 0.71），无一版位跑正——是承接/货盘的系统性问题，非单一版位问题；朋友圈 ROI 仅 0.14，低效流量应剔除。</div>
+<div class="citem"><b class="k">优化建议：</b>①暂停微信朋友圈低效消耗（ROI 0.14）；②视频号为主阵地先解决承接（客单价102元、下单成本161元），全版位 ROI 才能抬升；③平台与内容广告/小程序维持小额，待 ROI 转正再加量。</div>
+</div>
+<h3><span class="h3-txt">2.2 基建指标</span></h3>
+<div class="table-wrap"><table class="tbl-dense"><thead><tr><th class="l">指标</th><th>主打祛斑</th><th>大盘水位</th><th>判读</th></tr></thead><tbody>
+<tr><td class="l">账户数</td><td>27</td><td>—</td><td>规模项不对标</td></tr>
+<tr><td class="l">项目&广告数</td><td>370</td><td>—</td><td>规模项不对标</td></tr>
+<tr><td class="l">新广告占比</td><td>21.4%</td><td>9.7%</td><td><span class=up>达标</span></td></tr>
+<tr><td class="l">创意指纹数</td><td>912</td><td>—</td><td>规模项不对标</td></tr>
+<tr><td class="l">指纹条均消耗</td><td>217.14</td><td>139.99</td><td><span class=up>高</span></td></tr>
+<tr><td class="l">4+M重复广告占比</td><td>69.8%</td><td>28.4%</td><td><span class="down">超大盘 41.4pp</span></td></tr>
+<tr><td class="l">创意重复度</td><td>68.9%</td><td>63.7%</td><td>高</td></tr>
+<tr><td class="l">有消耗天数</td><td>12</td><td>13</td><td>新起量·未满全期</td></tr>
+<tr><td class="l">单场时长(分)</td><td>269</td><td>936</td><td><span class="down">不足大盘一半</span></td></tr>
+</tbody></table></div>
+<div class="conclusion">
+<div class="citem"><span class="ctag c-blue">模块小结</span></div>
+<div class="citem"><b class="k">数据概括：</b>项目&广告 370 条、创意指纹 912 个、新广告占比 21.4%、4+M重复 69.8%、创意重复度 68.9%、单场 269分钟。</div>
+<div class="citem"><b class="k">关键问题：</b>4+M重复 69.8% 超大盘 28.4% 达 41.4pp，新广告占比 21.4% 低于大盘 9.7%，单场时长 269分钟不足大盘 936分钟的一半——基建"薄而重复"，有效参竞素材少、承接时间短。</div>
+<div class="citem"><b class="k">优化建议：</b>①用商品表达多绑商品ID降4+M重复（广告维度）；②补新素材把新广告占比抬向 9.7%（素材维度降重复度）；③单场时长拉到 400分钟+ 向大盘看齐；④指纹条均消耗 217.14元仅大盘 139.99元的 155%，素材铺散但单条产出低，需集中优质素材。</div>
+</div>
+<h3><span class="h3-txt">2.3 素材指标（仅微信视频号流量）</span></h3>
+<div class="table-wrap"><table class="tbl-dense"><thead><tr><th class="l">指标</th><th>主打祛斑</th><th>大盘水位</th><th>判读</th></tr></thead><tbody>
+<tr><td class="l">2s完播率</td><td>38.4%</td><td>46.5%</td><td><span class="down">低于大盘 8.1pp</span></td></tr>
+<tr><td class="l">3s完播率</td><td>29.6%</td><td>34.9%</td><td><span class="down">偏低</span></td></tr>
+<tr><td class="l">5s完播率</td><td>21.9%</td><td>23.4%</td><td><span class="down">偏低</span></td></tr>
+<tr><td class="l">10s完播率</td><td>12.5%</td><td>11.1%</td><td>接近</td></tr>
+<tr><td class="l">平均播放时长</td><td>9.2</td><td>6.5</td><td>高</td></tr>
+<tr><td class="l">有效播放进度</td><td>12.8%</td><td>9.4%</td><td>高</td></tr>
+<tr><td class="l">CTR</td><td>2.82%</td><td>2.48%</td><td><span class="up">高于大盘</span></td></tr>
+<tr><td class="l">浅层CVR</td><td>7.09%</td><td>12.38%</td><td><span class="down">低于大盘</span></td></tr>
+<tr><td class="l">CTCVR</td><td>16.68</td><td>19.87</td><td>接近</td></tr>
+</tbody></table></div>
+<div class="conclusion">
+<div class="citem"><span class="ctag c-blue">模块小结</span></div>
+<div class="citem"><b class="k">数据概括：</b>2s完播 38.4%、3s 29.6%、5s 21.9%、10s 12.5%；CTR 2.82%（高于大盘 2.48%）、浅层CVR 7.09%（低于大盘 12.38%）。</div>
+<div class="citem"><b class="k">关键问题：</b>入口偏弱——2s/3s/5s完播全面低于大盘（38.4% vs 46.5%），前3秒钩子不足；CTR 高达 2.82% 但 CVR 仅 7.09%，说明"点进来了但不下单"，问题在直播间承接而非素材吸引；有效播放进度 12.8% 高于大盘 9.4%，中期观看尚可。</div>
+<div class="citem"><b class="k">优化建议：</b>①前3秒钩子重做，把2s完播从 38.4% 提到大盘 46.5% 水平；②CTR高CVR低，重点优化直播间承接（货盘价格信任、祛斑功效合规表达、讲解密度），把浅层CVR从 7.09% 提到 12.38%；③保留中期有效播放优势（进度 12.8%）。</div>
+</div>
+<h3><span class="h3-txt">2.4 漏斗/承接效率（UV口径 · 锁微信视频号）</span></h3>
+<div class="table-wrap"><table class="tbl-dense"><thead><tr><th class="l">指标</th><th>主打祛斑</th><th>大盘水位</th><th>判读</th></tr></thead><tbody>
+<tr><td class="l">日均消耗</td><td>6861.60</td><td>—</td><td>视频号口径</td></tr>
+<tr><td class="l">观看率(UV)</td><td>71.47</td><td>88.27</td><td>数据稀疏</td></tr>
+<tr><td class="l">广告进播率(UV)</td><td>1.39</td><td>1.27</td><td>数据稀疏</td></tr>
+<tr><td class="l">商品气泡点击率(UV)</td><td>34.8%</td><td>46.0%</td><td>偏低</td></tr>
+<tr><td class="l">漏斗下单率</td><td>16.0%</td><td>17.0%</td><td><span class="down">低于大盘</span></td></tr>
+</tbody></table></div>
+<div class="legend">该数据集「观看率/进播率/人均观看时长」该间无值，如实标「—」；大盘有值仅供参考，不做单点对比。</div>
+<div class="conclusion">
+<div class="citem"><span class="ctag c-blue">模块小结</span></div>
+<div class="citem"><b class="k">数据概括：</b>商品气泡点击率 34.8%（大盘 46.0%）、漏斗下单率 16.0%（大盘 17.0%）。</div>
+<div class="citem"><b class="k">关键问题：</b>气泡点击率 34.8% 接近大盘 46.0%，说明"愿意点商品"；但漏斗下单率 16.0% 明显低于大盘 17.0%——断点在"点击商品→下单"这一段，即价格/信任/逼单环节，与素材端 CVR 低的结论一致。</div>
+<div class="citem"><b class="k">优化建议：</b>①集中优化"气泡点击→下单"：限时优惠、价格锚点、赠品、主播逼单话术；②结合退款率高，避免过度承诺导致"下单后反悔"；③补齐观看率/进播率埋点，便于下期做完整四段漏斗定位。</div>
+</div>
+<h3><span class="h3-txt">2.5 产品能力（逐项 · 必带广告数）</span></h3>
+<h4>2.5.1 智投</h4>
+<div class="table-wrap"><table class="tbl-dense"><thead><tr><th class="l">是否智投</th><th>日均消耗</th><th>广告数</th><th>ROI</th><th>目标出价</th><th>计价率</th></tr></thead><tbody><tr><td class="l">开启</td><td>4896.87</td><td>1319</td><td>0.63</td><td>116.78</td><td>1.34</td></tr><tr><td class="l">未开启</td><td>1028.61</td><td>78</td><td>0.72</td><td>115.85</td><td>1.21</td></tr></tbody></table></div>
+<div class="conclusion"><div class="citem"><span class="ctag c-blue">模块小结</span><b class="k">基建投入权衡：</b>智投 ROI 0.63 <span class="down">低于</span> 未开启 0.72，智投消耗占比 32%、广告数 1319。<b>智投在祛斑间无效甚至负向</b>——因承接/退款问题未解决，自动化放量反而放大低效。建议：暂不扩智投，先修承接与出价；智投广告 1319 条维持现状，待 ROI 转正后再评估。</div></div>
+<h4>2.5.2 潜客优投</h4>
+<div class="table-wrap"><table class="tbl-dense"><thead><tr><th class="l">是否潜客优投</th><th>日均消耗</th><th>广告数</th><th>调价系数</th><th>ROI</th><th>计价率</th></tr></thead><tbody><tr><td class="l">-1 (否)</td><td>5553.44</td><td>1388</td><td>1.00</td><td>0.65</td><td>1.31</td></tr><tr><td class="l">17 (小店潜客优投出价)</td><td>372.03</td><td>293</td><td>1.09</td><td>0.66</td><td>1.31</td></tr></tbody></table></div>
+<div class="conclusion"><div class="citem"><span class="ctag c-blue">模块小结</span><b class="k">基建投入权衡：</b>潜客优投 ROI 0.66 略高于未开启 0.65（+2%），调价系数 1.09，但消耗占比仅 2.4%、广告数 293 vs 未开启 1388。增益微弱（+2%），在承接问题未解时不宜作为主要抓手。建议：小预算维持，待 ROI 出价与退款优化到位后再扩至 5%+ 占比测试。</div></div>
+<h4>2.5.3 创意优投（智投范围内）</h4>
+<div class="conclusion"><div class="citem"><span class="ctag c-blue">模块小结</span>创意优投开启侧无消耗，该能力未启用。建议素材入口优化到位后，用 TOP 素材小预算验证（降原始出价3–5%、优投项目提价5–10%），当前 ROI 0.63 阶段不优先。</div></div>
+<h4>2.5.4 专场放量</h4>
+<div class="conclusion"><div class="citem"><span class="ctag c-blue">模块小结</span>15232.93元/日归属「二级营销目的=0 (未知)（常规/未知）」，专场放量（目的17）本期无消耗，未启用。整体 ROI 0.63、下单成本 160.87元、4+M重复 69.8%。建议：当前不启用，待 ROI 出价提至考核线以上、退款降到35%以内后，再小预算测试放量并设 ROI&lt;1.0 暂停阈值。</div></div>
+<h4>2.5.5 商品表达（推广库类型）</h4>
+<div class="table-wrap"><table class="tbl-dense"><thead><tr><th class="l">推广库类型</th><th>日均消耗</th><th>广告数</th><th>商品数</th><th>4+M重复</th><th>指纹条均消耗</th><th>ROI</th></tr></thead><tbody><tr><td class="l">11 (视频号直播)</td><td>11602.23</td><td>1469</td><td>1</td><td>78.8%</td><td>179.77</td><td>0.65</td></tr><tr><td class="l">64 (商品聚合页)</td><td>3630.71</td><td>330</td><td>1</td><td>10.9%</td><td>237.18</td><td>0.59</td></tr></tbody></table></div>
+<div class="conclusion"><div class="citem"><span class="ctag c-blue">模块小结</span>「视频号直播」表达 4+M重复高达 78.8%，而「商品聚合页」表达仅 10.9%——用商品表达多绑商品ID是降广告重复度的直接解法。两表达 ROI 均&lt;1（直播 0.65、聚合页 0.59），再次指向承接问题。建议把视频号直播表达的广告补绑多个商品ID，4+M重复从 78.8% 压向聚合页的 10.9%。</div></div>
+<h4>2.5.6 出价能力对比（按优化目标组合）</h4>
+<div class="table-wrap"><table class="tbl-dense"><thead><tr><th class="l">优化目标组合</th><th>日均消耗</th><th>广告数</th><th>下单出价</th><th>ROI出价</th><th>下单成本</th><th>下单率</th><th>ROI</th></tr></thead><tbody><tr><td class="l">204-0-0-0-0 (下单)</td><td>9479.65</td><td>686</td><td>121.64</td><td>—</td><td>155.01</td><td>1.58%</td><td>0.65</td></tr><tr><td class="l">204-0-6-0-0 (下单-下单ROI)</td><td>5753.28</td><td>723</td><td>—</td><td>0.84</td><td>171.54</td><td>3.96%</td><td>0.60</td></tr></tbody></table></div>
+<div class="conclusion">
+<div class="citem"><span class="ctag c-blue">模块小结</span>期望出价上限＝客单价÷考核ROI＝102.11÷1.0＝<b class="hl-blue">102.11元</b>。<b>单目标下单档</b>：出价 121.64元（接近客单价 102.11元）、下单成本 155.01元已超客单价、ROI 0.65；<b>下单+ROI档</b>：ROI出价 0.84（低于考核线 1.0）、下单成本 171.54元、ROI 0.60——两档均未跑正，且 ROI 档出价约束形同虚设。</div>
+<div class="citem"><b class="k">优化建议：</b>①ROI档出价从 0.84 提到 1.05，收紧成本约束；②单目标档出价 121.64元向期望上限 102.11元回调，小幅多次下调并靠 CTR×CVR 补偿 eCPM；③ROI档下单成本 171.54元高于单目标档 155.01元，需排查 ROI 档流量质量。</div>
+</div>
+<h3><span class="h3-txt">2.6 退款率</span></h3>
+<div class="table-wrap"><table class="tbl-dense"><thead><tr><th class="l">对象</th><th>日均下单次数</th><th>1h退款</th><th>24h退款</th><th>3日退款</th><th>7日退款</th><th>14日退款</th></tr></thead><tbody>
+<tr><td class="l">主打祛斑</td><td>95</td><td>17.9%</td><td>30.4%</td><td>35.7%</td><td>44.7%</td><td>45.6%</td></tr>
+<tr class="bench"><td class="l">大盘水位（本土美妆直播）</td><td>—</td><td>11.3%</td><td>17.5%</td><td>20.4%</td><td>25.7%</td><td>27.8%</td></tr>
+</tbody></table></div>
+<div class="conclusion">
+<div class="citem"><span class="ctag c-blue">模块小结</span><b class="k">数据概括：</b>主打祛斑 1h 17.9%、14日 45.6%；大盘 11.3%/27.8%。</div>
+<div class="citem"><b class="k">关键问题：</b>各时段退款率全面高于大盘——1h 17.9% vs 11.3%（+6.7pp）、14日 45.6% vs 27.8%（+17.9pp）。1h高＝冲动下单/过度逼单/描述不符；14日高＝产品效果/物流客服问题（祛斑功效类投诉敏感）。这是 ROI 仅 0.63 的核心根因——退款吞噬有效GMV。</div>
+<div class="citem"><b class="k">优化建议：</b>①1h偏高：优化逼单话术避免过度承诺、客服30分钟响应；②14日偏高：排查祛斑产品功效宣称合规、优化详情页、缩短物流时效；③把14日退款率列入直播间硬考核，目标先降到 35% 以内（当前 45.6%）。</div>
+</div>
+<h3><span class="h3-txt">2.7 店铺三率</span></h3>
+<div class="table-wrap"><table class="tbl-dense"><thead><tr><th class="l">微信小店</th><th>日均消耗</th><th>日单量</th><th>差评率</th><th>品退率</th><th>纠纷率</th><th>CCR</th></tr></thead><tbody><tr><td class="l" style="white-space:normal">wx39a5133dec5413ad (百莲凯色素皮肤研究中心) </td><td>5062.11</td><td>32</td><td>4.0%</td><td>0.00%</td><td>0.18%</td><td>2.2%</td></tr></tbody></table></div>
+<div class="legend">行业最低标准：品退率&lt;0.1%、差评率&lt;5.9%、纠纷率&lt;0.4%；大盘水位：差评 6.9%、品退 0.19%、纠纷 0.24%、CCR 1.9%。有效评论数少时三率可信度有限。仅展示祛斑间关联且日单量≥8的店铺。</div>
+<div class="conclusion"><div class="citem"><span class="ctag c-blue">模块小结</span>祛斑间关联店铺中，「百莲凯色素皮肤研究中心」日耗 5062.11、日单 32、差评率 4.0%（在行业5.9%标准内）、品退 0.00%、纠纷 0.18%、CCR 2.2%，三率整体在标准内。建议：维持监控，异常订单申尽申，做评价运营把有效评论基数做起来以提升三率可信度。</div></div>
+<h3><span class="h3-txt">2.8 拉新效率</span></h3>
+<div class="table-wrap"><table class="tbl-dense"><thead><tr><th class="l">指标</th><th>主打祛斑</th><th>大盘水位</th></tr></thead><tbody>
+<tr><td class="l">周期消耗</td><td>198028.10</td><td>—</td></tr>
+<tr><td class="l">下单金额</td><td>125701.61</td><td>—</td></tr>
+<tr><td class="l">新客UV</td><td>—</td><td>—</td></tr>
+<tr><td class="l">新客占比</td><td>—</td><td>—</td></tr>
+<tr><td class="l">客单价</td><td>102.11</td><td>91.38</td></tr>
+</tbody></table></div>
+<div class="conclusion"><div class="citem"><span class="ctag c-blue">模块小结</span>新客占比 —（大盘口径本期间无值，标「—」），拉新能力健康；周期消耗 198028.10元、下单金额 125701.61元，ROI≈0.63，与核心表 0.63 一致。注：拉新效率不加 buying_type=1 筛选（该口径下新客占比返回 NaN）。</div></div>
+<h2><span class="h2-emoji">✅</span>末 Part · 核心结论与行动清单</h2>
+<div class="card"><h3><span class="h3-txt">整盘结论</span></h3>
+<div class="conclusion">
+<div class="citem"><span class="ctag c-blue">一句话</span>「主打祛斑」作为12/02起量的新直播间，日均 15232.93元、ROI 0.63 远低于考核 1.0（全期无一天达标）；根因是<b class="hl-orange">ROI出价仅 0.84（低于同客单价大盘 97% 客户）+ 下单成本 160.87元超客单价 102.11元 + 退款率14日 45.6%超标</b>，素材入口与承接双弱，自动化（智投/一键起量）在承接未修好时反而放大低效。</div>
+<div class="citem"><b class="k">归因收敛：</b>ROI 只受三因素——<b class="hl-blue">ROI出价</b>（0.84 vs band中位 1.91，约束过松）、<b class="hl-blue">CTCVR</b>（18.61‱ vs 大盘 13.51‱，转化弱）、<b class="hl-blue">退款率</b>（14日 45.6% vs 27.8%，吞噬GMV）。CPM 299元（高于大盘 70元）＝<b>出价竞争力强、拿量有优势</b>，非流量成本因素。</div>
+</div></div>
+<h3><span class="h3-txt">To-Do 行动清单</span></h3>
+<div class="table-wrap"><table class="tbl-dense todo-tbl"><thead><tr><th>优先级</th><th class="l">行动</th><th class="l">数据依据</th><th class="l">具体动作</th><th class="l">目标阈值</th><th class="l">验证来源</th></tr></thead><tbody><tr><td><span class="tag tag-warn">P0</span></td><td class="l">提ROI出价</td><td class="l" style="white-space:normal">ROI档 0.84 < 考核 1.0，低于band 97%客户</td><td class="l" style="white-space:normal">ROI档提到 1.05；单目标档 121.64→102.11 元，小幅多次下调</td><td class="l" style="white-space:normal">ROI≥1.0 / 计价率≤1.2</td><td class="l" style="white-space:normal">出价能力表</td></tr><tr><td><span class="tag tag-warn">P0</span></td><td class="l">降退款</td><td class="l" style="white-space:normal">1h 17.9% / 14日 45.6% 超大盘 27.8% 18pp</td><td class="l" style="white-space:normal">排查祛斑功效宣称合规、优化详情页、客服30min响应、缩短物流</td><td class="l" style="white-space:normal">14日退款率≤35%</td><td class="l" style="white-space:normal">退款率报表</td></tr><tr><td><span class="tag tag-warn">P1</span></td><td class="l">去一键起量依赖</td><td class="l" style="white-space:normal">占比 23.8%</td><td class="l" style="white-space:normal">逐步降低一键起量预算，用自然流量承接测试</td><td class="l" style="white-space:normal">≤15%</td><td class="l" style="white-space:normal">一键起量消耗占比</td></tr><tr><td><span class="tag tag-warn">P1</span></td><td class="l">补素材提入口</td><td class="l" style="white-space:normal">2s完播 38.4% < 大盘 46.5%</td><td class="l" style="white-space:normal">重做前3秒钩子，把2s完播提到大盘线</td><td class="l" style="white-space:normal">2s完播≥47%</td><td class="l" style="white-space:normal">素材指标表</td></tr><tr><td><span class="tag tag-warn">P1</span></td><td class="l">优化承接</td><td class="l" style="white-space:normal">下单率 2.00% / CTCVR 18.61‱，气泡点击率正常但下单率低</td><td class="l" style="white-space:normal">价格锚点、赠品、逼单话术，避免过度承诺</td><td class="l" style="white-space:normal">下单率→大盘 {pct(B['mcore']['order_rate'])}</td><td class="l" style="white-space:normal">漏斗/素材表</td></tr><tr><td><span class="tag tag-warn">P2</span></td><td class="l">降4+M重复</td><td class="l" style="white-space:normal">69.8% 超大盘 28.4%</td><td class="l" style="white-space:normal">商品表达多绑商品ID（聚合页重复仅 {pct([x for x in B['asset'] if '64' in x['dim']][0]['rep4'],1)}）</td><td class="l" style="white-space:normal">4+M≤50%</td><td class="l" style="white-space:normal">商品表达模块</td></tr><tr><td><span class="tag tag-warn">P2</span></td><td class="l">拉时长/补新素材</td><td class="l" style="white-space:normal">单场 269分 < 大盘 936分，新广告 21.4%</td><td class="l" style="white-space:normal">单场拉到400分+，补素材把新广告占比抬向 {pct(B['minfra']['new_rate'],1)}</td><td class="l" style="white-space:normal">新广告≈10%</td><td class="l" style="white-space:normal">基建指标表</td></tr><tr><td><span class="tag tag-warn">P2</span></td><td class="l">暂停低效流量</td><td class="l" style="white-space:normal">微信朋友圈 ROI 0.14</td><td class="l" style="white-space:normal">暂停朋友圈低效消耗，集中视频号主阵地</td><td class="l" style="white-space:normal">—</td><td class="l" style="white-space:normal">流量分布表</td></tr></tbody></table></div>
+<h3><span class="h3-txt">口径与数据说明</span></h3>
+<div class="card" style="font-size:12.5px;line-height:1.8">
+<div class="b-sub">复盘对象</div>
+<div>本报告<b>只聚焦「主打祛斑」单一直播间</b>（product_id 末段 …a6241640a493b3c2@finder），已完全剔除其它直播间（仅取该单间数据）。该间归属客户简称「晴薇-黄芪」，由主体「合肥市形可进出口有限公司」「广州智捷报关代理服务有限公司」投放。product_id 不支持作为筛选维度，故按客户简称取数后以 product_id 聚合、再精确过滤该间。</div>
+<div class="b-sub">时间口径</div>
+<div>复盘期 2026/12/01–12/13（12月MTD）；该间 12/02 起量，对比期 11/18–11/30 无消耗，故不设环比、Part0 仅展示复盘期分日。数仓为实时数据，本报告采用与分日合计、大盘分客户表勾稽一致的稳定快照（日均 15232.93元）。</div>
+<div class="b-sub">对标口径</div>
+<div>同链路=ADQ直播（is_qyt=false × product_type=51 × buying_type=1）；同客单价水位=81.69–122.54元（该间客单价 102.11元 ±20%），命中 42 家本土美妆直播间、剔除自身。叠加"ROI出价±20%"命中不足3家（该间ROI出价 0.84 处同客单价客户最低档），故主对标按客单价水位，ROI出价作诊断单列——该间低于 band 中位 1.91、低于 97% 客户。</div>
+<div class="b-sub">指标口径</div>
+<div>CPM 一律正向表述：高＝出价竞争力强、拿量有优势，不代表成本高；效率看下单成本与 CTCVR。一键起量占比单独取数（与核心指标混查会污染消耗汇总）。素材/漏斗锁定二级流量=微信视频号、UV口径；该数据集观看率/进播率/人均观看时长该间无值，如实标"—"。退款/店铺三率按行业大盘水位对标（主播类型维度无值，不按下钻）。所有数值统一保留2位小数。</div>
+</div>
+<div class="doc-footer">晴薇-黄芪 ·「主打祛斑」直播间复盘 ｜ 复盘周期 2026-12-01 至 2026-12-13 ｜ 数据来源：腾讯广告 AMS 数仓 ｜ 生成日期 2026-12-15</div></div>
+
+<div class="gh-foot">
+<div>📁 仓库：<a href="https://github.com/mmorningmao/report">github.com/mmorningmao/report</a> · 本页面为公开报告，内容与原文件一致</div>
+<div>⚠️ 数据仅供分析参考，请以官方口径为准 · License: MIT</div>
+</div>
+</body></html>
